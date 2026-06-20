@@ -1,0 +1,2 @@
+When end-user is filling a Html form with Persian keyboard and inputting numbers, there would be conflicts in your back-end database data. Some English numbers and others Persian. To prevent this issue we should convert all Persian numbers to english in back-end. So just use this function to normalize any Persian input submitting to back-end. If there are any problems, please let me know:
+Rezapourmokhtar@gmail.com
